@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: UNLICENSED
 
-pragma solidity >=0.6.6 <0.8.0;
+pragma solidity >=0.7.0 <0.8.0;
 
 import './UniswapV2Library.sol';
 import './interfaces/IERC20.sol';
@@ -198,4 +198,5 @@ contract Flashswap {
 
     receive() external payable {}
 }
+
 
